@@ -1,6 +1,10 @@
 If you've never used an object-oriented programming language before, you'll need to learn a few basic concepts before you can begin writing any code. Object-Oriented Programming uses "objects" to model real world objects. 
 
-Object-Oriented Programming consist of some important concepts namely Encapsulation, Polymorphism, Inheritance and Abstraction. These features are generally referred to as the OOPS concepts. 
+Object-Oriented Programming consist of some important concepts namely:
+* Encapsulation, 
+* Polymorphism, 
+* Inheritance 
+* Abstraction. These features are generally referred to as the OOPS concepts. 
 
 Real-world objects share two characteristics: They all have state and behavior. Dogs have state (name, color, breed, hungry) and behavior (barking, fetching, wagging tail). Bicycles also have state (current gear, current pedal cadence, current speed) and behavior (changing gear, changing pedal cadence, applying brakes). Identifying the state and behavior for real-world objects is a great way to begin thinking in terms of object-oriented programming.
 
